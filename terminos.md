@@ -5,12 +5,12 @@ title: Términos de uso de Fabrica de Clips
 
 Última actualización: 25 de diciembre de 2026
 
-Al usar Fabrica de Clips aceptas estos términos, la [Política de privacidad](privacidad.html) y los [Términos del Servicio de YouTube](https://www.youtube.com/t/terms).
+Al usar Fabrica de Clips aceptas estos términos, la [Política de privacidad](privacidad.html) y los [Términos del Servicio de YouTube](https://www.youtube.com/t/terms). Si conectas TikTok, también aplican sus [términos](https://www.tiktok.com/legal/terms-of-service).
 
 - El servicio es privado y por invitación.
-- Conecta solo canales tuyos o que tengas permiso para administrar.
+- Conecta solo canales y cuentas tuyos o que tengas permiso para administrar.
 - Tú decides qué se publica. Revisa cada clip y asegúrate de tener derecho a publicarlo.
-- Respeta las reglas de YouTube y los derechos de los creadores.
+- Respeta las reglas de cada plataforma y los derechos de los creadores.
 - Podemos suspender el acceso si se usa de forma indebida.
 - El servicio puede fallar o interrumpirse, y no garantizamos resultados ni vistas.
 
