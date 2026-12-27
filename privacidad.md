@@ -3,7 +3,7 @@ title: Política de privacidad de Fabrica de Clips
 ---
 # Política de privacidad de Fabrica de Clips
 
-Última actualización: 25 de diciembre de 2026
+Última actualización: 26 de diciembre de 2026
 
 Fabrica de Clips usa los Servicios de la API de YouTube. También aplica la [Política de Privacidad de Google](https://policies.google.com/privacy).
 
@@ -29,7 +29,7 @@ El permiso que pide Google permite administrar la cuenta de YouTube. Nosotros so
 
 En TikTok pedimos dos permisos: ver los datos básicos de la cuenta y subir videos como borrador. No publicamos en TikTok por ti.
 
-En Instagram pedimos dos permisos: ver los datos básicos de la cuenta y publicar contenido. No leemos tus mensajes ni tus comentarios.
+En Instagram usamos dos permisos: ver los datos básicos de la cuenta y publicar contenido. El inicio de sesión de Meta incluye además, de forma obligatoria, el permiso para administrar mensajes. No lo usamos: no leemos ni enviamos mensajes, ni leemos tus comentarios.
 
 ## Con quién los compartimos
 
